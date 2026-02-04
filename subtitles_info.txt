@@ -1,0 +1,66 @@
+# Subtitles for [Toonworld4all] My Daemon S01E12 1080p HEVC 10bit NF WEB-DL Multi Audio 5.1 ESub
+
+Language: eng
+Title: English (Forced)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/86efe520449583ce4653a5fe35a8ba62.ass
+Filename: 854e7b67e19a35a6_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English (SDH)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/1e858b24d8f56a9c77a346c06d88d887.ass
+Filename: 83b693dc273da8df_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/7ef0179f1497ef90ba61e7e66ab5c49b.ass
+Filename: fff5f11c7f39c63f_eng_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/ea7bd34a16051197b4d54287572be609.ass
+Filename: 45e93f3268056e85_eng_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: unknown
+Title: Filipino
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/ad73cedfe75ad6a5f95c4b02e79e7386.ass
+Filename: 71bd98b3d1c38ebf_unknown_4.ass
+
+--------------------------------------------------------------------------------
+
+Language: unknown
+Title: Malay
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/067f9a8b01809a15c3af0ace8cec87dd.ass
+Filename: c7fd53694c861ad0_unknown_5.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Japanese (Forced)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/b557a0c96851a4079342bc8ebc51718f.ass
+Filename: 9181a4a6395e2410_jpn_6.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Japanese (SDH)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/a82c9634a342fc4e91682d9785e459d7.ass
+Filename: bc94d83c5311074c_jpn_7.ass
+
+--------------------------------------------------------------------------------
+

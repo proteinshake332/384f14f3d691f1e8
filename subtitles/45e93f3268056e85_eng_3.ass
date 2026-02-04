@@ -1,0 +1,249 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.02,0:00:07.31,Default,,0,0,0,,WANTED!
+Dialogue: 0,0:00:07.40,0:00:09.82,Default,,0,0,0,,KENTO TACHIBANA, AGE 11\NSTORAGE DAEMON
+Dialogue: 0,0:00:23.73,0:00:25.27,Default,,0,0,0,,{\i1}Yes. Hello.{\i0}
+Dialogue: 0,0:00:25.35,0:00:29.31,Default,,0,0,0,,{\i1}I hacked the military,{\i0}\N{\i1}but it seems they haven't found Kento yet.{\i0}
+Dialogue: 0,0:00:29.40,0:00:32.48,Default,,0,0,0,,{\i1}I'll let you know if I get any new info.{\i0}
+Dialogue: 0,0:00:33.19,0:00:35.40,Default,,0,0,0,,{\i1}I'm coming, Kento and Anna.{\i0}
+Dialogue: 0,0:02:32.15,0:02:34.07,Default,,0,0,0,,- Ribbit?\N- That's not our target.
+Dialogue: 0,0:02:34.15,0:02:35.78,Default,,0,0,0,,That's a frog daemon.
+Dialogue: 0,0:02:35.85,0:02:37.73,Default,,0,0,0,,- Exterminate it.\N- Ribbit!
+Dialogue: 0,0:02:44.69,0:02:45.73,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:02:46.23,0:02:47.23,Default,,0,0,0,,Anna.
+Dialogue: 0,0:03:04.48,0:03:07.02,Default,,0,0,0,,- Welcome back, you two.\N- Anna.
+Dialogue: 0,0:03:07.90,0:03:10.23,Default,,0,0,0,,What's wrong? You don't look well.
+Dialogue: 0,0:03:10.90,0:03:15.36,Default,,0,0,0,,The army almost spotted me\Nwhile I was looking for food.
+Dialogue: 0,0:03:15.90,0:03:19.98,Default,,0,0,0,,But a frog daemon showed up,
+Dialogue: 0,0:03:20.69,0:03:22.98,Default,,0,0,0,,so I got away without being seen.
+Dialogue: 0,0:03:23.85,0:03:26.06,Default,,0,0,0,,I guess you were lucky.
+Dialogue: 0,0:03:27.65,0:03:32.48,Default,,0,0,0,,No! The frog daemon died instead of me.
+Dialogue: 0,0:03:32.56,0:03:35.81,Default,,0,0,0,,It's all my fault.\NIt didn't do anything wrong.
+Dialogue: 0,0:03:35.90,0:03:37.78,Default,,0,0,0,,Anna!
+Dialogue: 0,0:03:37.85,0:03:40.98,Default,,0,0,0,,That's not true. It wasn't your fault.
+Dialogue: 0,0:03:41.94,0:03:45.36,Default,,0,0,0,,It's the humans that are in the wrong.
+Dialogue: 0,0:03:49.06,0:03:51.64,Default,,0,0,0,,You don't have to worry anymore.
+Dialogue: 0,0:03:52.40,0:03:55.57,Default,,0,0,0,,We will soon join forces
+Dialogue: 0,0:03:55.65,0:03:59.98,Default,,0,0,0,,to ensure no more daemons are slaughtered.
+Dialogue: 0,0:04:00.48,0:04:02.02,Default,,0,0,0,,Anna!
+Dialogue: 0,0:04:05.81,0:04:09.64,Default,,0,0,0,,The area ahead is\Na designated defense zone.
+Dialogue: 0,0:04:10.27,0:04:12.52,Default,,0,0,0,,May I see your security pass?
+Dialogue: 0,0:04:13.27,0:04:17.35,Default,,0,0,0,,The Peace Organization asked me to\Ninvestigate. Let me through.
+Dialogue: 0,0:04:17.44,0:04:22.02,Default,,0,0,0,,I'm sorry. We can't let\Nanyone through without a pass.
+Dialogue: 0,0:04:28.48,0:04:31.52,Default,,0,0,0,,She's a member of my team.
+Dialogue: 0,0:04:32.31,0:04:33.31,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,0:04:37.98,0:04:39.73,Default,,0,0,0,,Eradicate mankind?
+Dialogue: 0,0:04:39.81,0:04:41.77,Default,,0,0,0,,But why Kento and Anna?
+Dialogue: 0,0:04:43.40,0:04:48.03,Default,,0,0,0,,The unidentified daemon is\Nafter Pandaemonium's claw.
+Dialogue: 0,0:04:48.90,0:04:53.94,Default,,0,0,0,,It knows Anna can destroy\Nthe reinforced glass at the museum.
+Dialogue: 0,0:04:55.23,0:04:59.81,Default,,0,0,0,,The daemon that can rewind time?\NThe one Kento's been looking for?
+Dialogue: 0,0:05:00.56,0:05:04.77,Default,,0,0,0,,At this point, I don't know\Nwhat the daemon's ability is.
+Dialogue: 0,0:05:05.48,0:05:08.44,Default,,0,0,0,,But the fact remains. They are in danger.
+Dialogue: 0,0:05:09.81,0:05:11.69,Default,,0,0,0,,Boss, I brought him.
+Dialogue: 0,0:05:14.10,0:05:14.93,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:05:16.23,0:05:17.27,Default,,0,0,0,,Igisu!
+Dialogue: 0,0:05:17.35,0:05:20.39,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:05:20.48,0:05:23.65,Default,,0,0,0,,Your cooperation would benefit us both.
+Dialogue: 0,0:05:24.35,0:05:28.43,Default,,0,0,0,,The chairman ordered us to find\Nthe daemon before the military,
+Dialogue: 0,0:05:28.52,0:05:30.19,Default,,0,0,0,,and protect them.
+Dialogue: 0,0:05:34.23,0:05:38.56,Default,,0,0,0,,Thank you for letting me in.\NAnd for bringing Igisu to me.
+Dialogue: 0,0:05:39.15,0:05:42.23,Default,,0,0,0,,But I'll look for Kento on my own.
+Dialogue: 0,0:05:43.31,0:05:45.73,Default,,0,0,0,,What? You ungrateful girl!
+Dialogue: 0,0:05:45.81,0:05:49.06,Default,,0,0,0,,Mr. Kokonoe is trying\Nto be nice to you, but you…
+Dialogue: 0,0:05:50.90,0:05:53.40,Default,,0,0,0,,Contact me if you find him.
+Dialogue: 0,0:05:54.06,0:05:56.35,Default,,0,0,0,,I'm as worried as you are.
+Dialogue: 0,0:05:58.85,0:06:00.35,Default,,0,0,0,,I have a question.
+Dialogue: 0,0:06:01.02,0:06:04.60,Default,,0,0,0,,What will happen to Anna\Nonce this is all over?
+Dialogue: 0,0:06:06.02,0:06:09.52,Default,,0,0,0,,That's something the chairman decides.
+Dialogue: 0,0:06:12.65,0:06:15.32,Default,,0,0,0,,You're just doing your job, right?
+Dialogue: 0,0:06:20.65,0:06:23.15,Default,,0,0,0,,{\i1}I hacked Hakata City's{\i0}\N{\i1}surveillance cameras{\i0}
+Dialogue: 0,0:06:23.23,0:06:25.73,Default,,0,0,0,,{\i1}and captured someone who looks like Kento!{\i0}
+Dialogue: 0,0:06:25.81,0:06:30.14,Default,,0,0,0,,{\i1}He's in the western part of the city.{\i0}\N{\i1}Sending you the location now.{\i0}
+Dialogue: 0,0:06:35.40,0:06:38.69,Default,,0,0,0,,Delete the data once you've sent it.
+Dialogue: 0,0:06:39.23,0:06:41.44,Default,,0,0,0,,We need to slow the military down.
+Dialogue: 0,0:06:53.60,0:06:54.48,Default,,0,0,0,,Anna?
+Dialogue: 0,0:06:58.40,0:07:00.15,Default,,0,0,0,,Anna.
+Dialogue: 0,0:07:22.02,0:07:26.27,Default,,0,0,0,,I loved the fried noodles\Nwith eggplant you used to make.
+Dialogue: 0,0:07:26.35,0:07:28.31,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:29.65,0:07:35.11,Default,,0,0,0,,You like your fried noodles\Nwith eggplant. It totally slipped my mind.
+Dialogue: 0,0:07:35.73,0:07:36.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:38.23,0:07:39.40,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:07:39.48,0:07:42.48,Default,,0,0,0,,Fried noodles with beef\Nlooks good too. Right, Anna?
+Dialogue: 0,0:07:47.31,0:07:50.19,Default,,0,0,0,,You really do love Anna, don't you?
+Dialogue: 0,0:07:50.94,0:07:52.69,Default,,0,0,0,,She's adorable.
+Dialogue: 0,0:07:53.19,0:07:57.02,Default,,0,0,0,,They're wrong about her.\NAnna can't possibly be dangerous.
+Dialogue: 0,0:07:57.56,0:08:00.35,Default,,0,0,0,,Her power is incredible sometimes, but…
+Dialogue: 0,0:08:01.02,0:08:02.02,Default,,0,0,0,,That's right.
+Dialogue: 0,0:08:02.94,0:08:06.44,Default,,0,0,0,,Anna's power is amazing.
+Dialogue: 0,0:08:06.52,0:08:08.35,Default,,0,0,0,,Anna!
+Dialogue: 0,0:08:08.44,0:08:09.27,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:08:11.19,0:08:13.11,Default,,0,0,0,,- Mom, are you okay?\N- Anna.
+Dialogue: 0,0:08:13.19,0:08:15.32,Default,,0,0,0,,Anna, why did you do that?
+Dialogue: 0,0:08:15.40,0:08:17.65,Default,,0,0,0,,- Anna.\N- I'm all right.
+Dialogue: 0,0:08:17.73,0:08:19.52,Default,,0,0,0,,- Anna?\N- Don't scold her.
+Dialogue: 0,0:08:19.60,0:08:21.35,Default,,0,0,0,,Okay, Mom.
+Dialogue: 0,0:08:21.44,0:08:22.27,Default,,0,0,0,,Anna.
+Dialogue: 0,0:08:22.35,0:08:24.31,Default,,0,0,0,,What do you mean "Mom"?
+Dialogue: 0,0:08:24.40,0:08:25.32,Default,,0,0,0,,Anna?
+Dialogue: 0,0:08:26.40,0:08:28.44,Default,,0,0,0,,Ms. Kaede! Igisu!
+Dialogue: 0,0:08:28.52,0:08:29.60,Default,,0,0,0,,Anna!
+Dialogue: 0,0:08:29.69,0:08:31.44,Default,,0,0,0,,- Igigi!\N- Anna!
+Dialogue: 0,0:08:31.52,0:08:33.81,Default,,0,0,0,,Long time no see, Kento, Anna.
+Dialogue: 0,0:08:35.19,0:08:38.65,Default,,0,0,0,,Are you a friend of my son's?
+Dialogue: 0,0:08:45.81,0:08:50.23,Default,,0,0,0,,Kento, it's great you got your mom back.
+Dialogue: 0,0:08:51.31,0:08:53.14,Default,,0,0,0,,May I have a word with you?
+Dialogue: 0,0:08:53.65,0:08:56.65,Default,,0,0,0,,Ms. Tachibana,\NI'm borrowing Kento for a moment.
+Dialogue: 0,0:08:57.31,0:09:00.69,Default,,0,0,0,,Wait here, Mom. I'll be right back.
+Dialogue: 0,0:09:01.35,0:09:02.85,Default,,0,0,0,,- Igigi.\N- Anna!
+Dialogue: 0,0:09:03.48,0:09:05.06,Default,,0,0,0,,You should wait here too.
+Dialogue: 0,0:09:08.85,0:09:09.85,Default,,0,0,0,,Anna.
+Dialogue: 0,0:09:14.27,0:09:16.23,Default,,0,0,0,,We don't have much time.
+Dialogue: 0,0:09:16.31,0:09:19.02,Default,,0,0,0,,You can't hide out here forever.
+Dialogue: 0,0:09:19.10,0:09:20.85,Default,,0,0,0,,Let's leave Hakata, Kento.
+Dialogue: 0,0:09:21.52,0:09:23.77,Default,,0,0,0,,Then I better tell my mom.
+Dialogue: 0,0:09:26.19,0:09:27.52,Default,,0,0,0,,Listen, Kento.
+Dialogue: 0,0:09:27.60,0:09:31.27,Default,,0,0,0,,There's an evil daemon\Nplotting humanity's demise.
+Dialogue: 0,0:09:32.10,0:09:33.18,Default,,0,0,0,,Really?
+Dialogue: 0,0:09:34.27,0:09:37.69,Default,,0,0,0,,Kento, that's not your mom in there.
+Dialogue: 0,0:09:38.48,0:09:40.40,Default,,0,0,0,,- It's a dae--\N- Enough!
+Dialogue: 0,0:09:40.48,0:09:43.98,Default,,0,0,0,,I know she's not my mom. At least not yet.
+Dialogue: 0,0:09:44.06,0:09:45.81,Default,,0,0,0,,But over time,
+Dialogue: 0,0:09:45.90,0:09:47.86,Default,,0,0,0,,she'll become my real mom.
+Dialogue: 0,0:09:47.94,0:09:51.07,Default,,0,0,0,,So can't we give her a little more time?
+Dialogue: 0,0:09:55.35,0:09:57.10,Default,,0,0,0,,She's deceiving you.
+Dialogue: 0,0:09:58.65,0:10:02.65,Default,,0,0,0,,I just want to be with my mom and Anna.
+Dialogue: 0,0:10:03.23,0:10:06.94,Default,,0,0,0,,Would you please give us\Na little more time?
+Dialogue: 0,0:10:19.31,0:10:20.19,Default,,0,0,0,,Igigi?
+Dialogue: 0,0:10:24.40,0:10:25.65,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:10:27.44,0:10:28.32,Default,,0,0,0,,Igigi?
+Dialogue: 0,0:10:36.06,0:10:37.10,Default,,0,0,0,,Igigi?
+Dialogue: 0,0:10:40.31,0:10:45.73,Default,,0,0,0,,You can stay in there\Nif you'd rather be humanity's little pet.
+Dialogue: 0,0:10:46.23,0:10:48.69,Default,,0,0,0,,You've finally shown your true colors.
+Dialogue: 0,0:10:55.23,0:10:56.90,Default,,0,0,0,,Anna, I'm sorry.
+Dialogue: 0,0:10:56.98,0:10:57.86,Default,,0,0,0,,Anna.
+Dialogue: 0,0:10:58.44,0:11:01.98,Default,,0,0,0,,- I have a favor to ask.\N- Anna?
+Dialogue: 0,0:11:02.48,0:11:07.19,Default,,0,0,0,,It would make me so happy\Nif you could accept my mom.
+Dialogue: 0,0:11:07.27,0:11:11.19,Default,,0,0,0,,Let's all live together\Nas a family again. Okay?
+Dialogue: 0,0:11:11.27,0:11:12.98,Default,,0,0,0,,Anna.
+Dialogue: 0,0:11:15.35,0:11:16.23,Default,,0,0,0,,Anna?
+Dialogue: 0,0:11:16.31,0:11:17.35,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:11:18.27,0:11:21.19,Default,,0,0,0,,Release Igisu now,\Nyou piece-of-shit daemon!
+Dialogue: 0,0:11:22.19,0:11:24.40,Default,,0,0,0,,You're worried about a daemon?
+Dialogue: 0,0:11:26.27,0:11:31.15,Default,,0,0,0,,A human like you\Nwho only cares about exploiting them?
+Dialogue: 0,0:12:04.81,0:12:09.81,Default,,0,0,0,,You brought this on yourself\Nwhen you tried to take Kento away.
+Dialogue: 0,0:12:09.90,0:12:11.03,Default,,0,0,0,,Ms. Kaede!
+Dialogue: 0,0:12:15.10,0:12:16.18,Default,,0,0,0,,Kento.
+Dialogue: 0,0:12:24.27,0:12:25.35,Default,,0,0,0,,Mom!
+Dialogue: 0,0:12:30.77,0:12:33.69,Default,,0,0,0,,Let's make a deal, Kento.
+Dialogue: 0,0:12:34.65,0:12:36.57,Default,,0,0,0,,Anna.
+Dialogue: 0,0:12:36.65,0:12:38.48,Default,,0,0,0,,Are you okay with this?
+Dialogue: 0,0:12:38.56,0:12:40.89,Default,,0,0,0,,She'll die if nothing is done.
+Dialogue: 0,0:12:43.02,0:12:45.65,Default,,0,0,0,,How could you? You're the worst!
+Dialogue: 0,0:12:46.44,0:12:52.36,Default,,0,0,0,,I could use my ability to save her\Nif you just listen to me.
+Dialogue: 0,0:12:53.35,0:12:55.23,Default,,0,0,0,,What will it be, Kento?
+Dialogue: 0,0:13:01.23,0:13:02.69,Default,,0,0,0,,Pestilent humans!
+Dialogue: 0,0:13:05.27,0:13:08.06,Default,,0,0,0,,Kento, it's up to you.
+Dialogue: 0,0:13:18.56,0:13:19.69,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:13:20.69,0:13:23.61,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:13:25.15,0:13:27.19,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:13:29.52,0:13:31.35,Default,,0,0,0,,No way! Ms. Kaede?
+Dialogue: 0,0:13:36.65,0:13:37.57,Default,,0,0,0,,She's alive.
+Dialogue: 0,0:13:42.65,0:13:44.15,Default,,0,0,0,,The wound's gone.
+Dialogue: 0,0:13:44.81,0:13:46.23,Default,,0,0,0,,What happened here?
+Dialogue: 0,0:13:46.98,0:13:49.06,Default,,0,0,0,,SELF-DEFENSE FORCE OFFICIAL ID\NSHINYA MAKI
+Dialogue: 0,0:13:50.56,0:13:51.81,Default,,0,0,0,,Clear to enter.
+Dialogue: 0,0:13:54.65,0:13:55.48,Default,,0,0,0,,Anna?
+Dialogue: 0,0:14:02.31,0:14:05.14,Default,,0,0,0,,Anna!
+Dialogue: 0,0:14:08.94,0:14:11.94,Default,,0,0,0,,My head hurts!
+Dialogue: 0,0:14:12.94,0:14:15.90,Default,,0,0,0,,That's the Peace Organization's\Nlatest collar.
+Dialogue: 0,0:14:15.98,0:14:20.27,Default,,0,0,0,,I modified it so it could be used\Non humans contaminated by daemonium.
+Dialogue: 0,0:14:20.77,0:14:25.65,Default,,0,0,0,,I wouldn't try to remove it\Nor have Anna store it if I were you.
+Dialogue: 0,0:14:26.52,0:14:30.77,Default,,0,0,0,,Part of the collar is bonded\Nwith the nerves in your neck.
+Dialogue: 0,0:14:31.85,0:14:33.60,Default,,0,0,0,,You must be in terrible pain.
+Dialogue: 0,0:14:39.27,0:14:40.90,Default,,0,0,0,,Please show me your ID.
+Dialogue: 0,0:14:44.19,0:14:47.90,Default,,0,0,0,,Your unit has no business here.
+Dialogue: 0,0:14:47.98,0:14:50.56,Default,,0,0,0,,Why are you here? What's in your vehicle?
+Dialogue: 0,0:14:53.56,0:14:56.44,Default,,0,0,0,,What the hell?\NThat's the boy who's wanted!
+Dialogue: 0,0:14:56.52,0:14:58.69,Default,,0,0,0,,Inform our superior officer now!
+Dialogue: 0,0:15:11.35,0:15:12.68,Default,,0,0,0,,{\i1}Attention, everyone.{\i0}
+Dialogue: 0,0:15:12.77,0:15:15.56,Default,,0,0,0,,{\i1}Be prepared to engage{\i0}\N{\i1}with the dangerous daemon.{\i0}
+Dialogue: 0,0:15:16.06,0:15:18.77,Default,,0,0,0,,{\i1}It's been reported to be in the museum.{\i0}
+Dialogue: 0,0:15:19.98,0:15:23.77,Default,,0,0,0,,{\i1}I repeat, the dangerous daemon{\i0}\N{\i1}is in the museum!{\i0}
+Dialogue: 0,0:15:25.48,0:15:27.52,Default,,0,0,0,,You guys stay right there!
+Dialogue: 0,0:15:40.81,0:15:42.56,Default,,0,0,0,,Fire! Take him out!
+Dialogue: 0,0:15:48.44,0:15:52.44,Default,,0,0,0,,I'm getting really sick\Nof you damn humans.
+Dialogue: 0,0:16:00.90,0:16:02.61,Default,,0,0,0,,What the hell is this?
+Dialogue: 0,0:16:02.69,0:16:04.90,Default,,0,0,0,,This way, sir. Get out while you can!
+Dialogue: 0,0:16:16.31,0:16:18.14,Default,,0,0,0,,Something's not right.
+Dialogue: 0,0:16:38.90,0:16:39.73,Default,,0,0,0,,Anna.
+Dialogue: 0,0:16:44.15,0:16:50.23,Default,,0,0,0,,Hurry up and block the entrance,\Nor Kento will suffer even more.
+Dialogue: 0,0:16:55.15,0:16:55.98,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:02.56,0:17:05.56,Default,,0,0,0,,My head feels like it's gonna explode!
+Dialogue: 0,0:17:05.65,0:17:06.69,Default,,0,0,0,,Anna.
+Dialogue: 0,0:17:06.77,0:17:10.94,Default,,0,0,0,,The daemonium particle\Nin his head is hatching.
+Dialogue: 0,0:17:11.90,0:17:15.15,Default,,0,0,0,,Maybe the energy from the collar\Nis resonating with it.
+Dialogue: 0,0:17:15.23,0:17:17.11,Default,,0,0,0,,Causing it to awaken.
+Dialogue: 0,0:17:17.85,0:17:19.77,Default,,0,0,0,,The growth rate is abnormal.
+Dialogue: 0,0:17:22.85,0:17:23.98,Default,,0,0,0,,It really hurts!
+Dialogue: 0,0:17:24.73,0:17:27.90,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:28.48,0:17:29.40,Default,,0,0,0,,Parah!
+Dialogue: 0,0:17:35.15,0:17:39.07,Default,,0,0,0,,How can we get inside\Nto save Kento and Anna?
+Dialogue: 0,0:17:39.85,0:17:41.73,Default,,0,0,0,,Ando, do your thing.
+Dialogue: 0,0:17:42.44,0:17:43.69,Default,,0,0,0,,Yes, sir.
+Dialogue: 0,0:17:43.77,0:17:44.81,Default,,0,0,0,,Doors!
+Dialogue: 0,0:17:44.90,0:17:46.23,Default,,0,0,0,,Door!
+Dialogue: 0,0:17:47.94,0:17:50.44,Default,,0,0,0,,Anna, destroy this.
+Dialogue: 0,0:17:50.52,0:17:52.44,Default,,0,0,0,,Anna, don't.
+Dialogue: 0,0:17:54.77,0:17:57.06,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:59.90,0:18:03.73,Default,,0,0,0,,It seems you can't destroy\Nthe glass in your current state.
+Dialogue: 0,0:18:03.81,0:18:06.77,Default,,0,0,0,,I need you at your strongest.
+Dialogue: 0,0:18:11.27,0:18:13.52,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:20.15,0:18:21.15,Default,,0,0,0,,Anna?
+Dialogue: 0,0:18:23.60,0:18:27.23,Default,,0,0,0,,{\an8}Anna, let's be together forever. Okay?
+Dialogue: 0,0:18:33.19,0:18:34.19,Default,,0,0,0,,Anna?
+Dialogue: 0,0:18:42.31,0:18:44.60,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:48.65,0:18:50.69,Default,,0,0,0,,Rawr!
+Dialogue: 0,0:18:56.31,0:18:59.44,Default,,0,0,0,,Rawr!
+Dialogue: 0,0:19:03.27,0:19:04.85,Default,,0,0,0,,Chu mi?
+Dialogue: 0,0:19:05.35,0:19:06.35,Default,,0,0,0,,- Rawr!\N- Chu mi!
+Dialogue: 0,0:19:13.56,0:19:14.39,Default,,0,0,0,,Rawr!
+Dialogue: 0,0:19:18.44,0:19:21.23,Default,,0,0,0,,Chu mi?
+Dialogue: 0,0:19:32.35,0:19:34.06,Default,,0,0,0,,Anna.
+Dialogue: 0,0:19:34.81,0:19:39.23,Default,,0,0,0,,Anna. Do you still believe\Ncoexistence is possible?
+Dialogue: 0,0:19:39.98,0:19:45.11,Default,,0,0,0,,Even if humans were able to repress\Ntheir negative feelings toward daemons,
+Dialogue: 0,0:19:45.60,0:19:48.10,Default,,0,0,0,,we would never be able to live in peace.
+Dialogue: 0,0:19:49.27,0:19:50.85,Default,,0,0,0,,Chu mi?
+Dialogue: 0,0:19:51.81,0:19:53.39,Default,,0,0,0,,You already know that.
+Dialogue: 0,0:19:54.69,0:19:56.52,Default,,0,0,0,,Let's help each other.
+Dialogue: 0,0:19:56.60,0:20:02.73,Default,,0,0,0,,If we don't, we daemons will\Nforever be oppressed by humans.
+Dialogue: 0,0:20:02.81,0:20:06.39,Default,,0,0,0,,We need to band together\Nto create a safe haven.
+Dialogue: 0,0:20:06.48,0:20:11.31,Default,,0,0,0,,Where no one can threaten our existence.\NWe must destroy mankind to do that.
+Dialogue: 0,0:20:12.15,0:20:16.44,Default,,0,0,0,,And you must use\Nyour power in our service.
+Dialogue: 0,0:20:20.69,0:20:21.52,Default,,0,0,0,,Door.
+Dialogue: 0,0:20:24.23,0:20:25.23,Default,,0,0,0,,Door!
+Dialogue: 0,0:20:26.23,0:20:27.06,Default,,0,0,0,,Parah.
+Dialogue: 0,0:20:27.56,0:20:28.60,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:20:30.23,0:20:33.73,Default,,0,0,0,,Anna, whose side are you on?
+Dialogue: 0,0:20:34.35,0:20:35.77,Default,,0,0,0,,Humans?
+Dialogue: 0,0:20:36.56,0:20:39.27,Default,,0,0,0,,Or daemons?
+Dialogue: 0,0:20:45.31,0:20:46.31,Default,,0,0,0,,- Huh?\N- What?
+Dialogue: 0,0:20:52.27,0:20:53.35,Default,,0,0,0,,Chu mi.
+Dialogue: 0,0:20:56.06,0:20:56.98,Default,,0,0,0,,Chu mi?
+Dialogue: 0,0:20:58.02,0:20:58.98,Default,,0,0,0,,I see.
+Dialogue: 0,0:20:59.48,0:21:00.56,Default,,0,0,0,,How disappointing.
+Dialogue: 0,0:21:01.31,0:21:04.98,Default,,0,0,0,,I thought we could be a family.
+Dialogue: 0,0:21:09.56,0:21:10.98,Default,,0,0,0,,Listen to me, mankind.
+Dialogue: 0,0:21:11.06,0:21:15.35,Default,,0,0,0,,You shall now suffer\Nthe daemons' wrath against you!
+Dialogue: 0,0:21:16.40,0:21:19.40,Default,,0,0,0,,Ando! Get us out of here now!
+Dialogue: 0,0:23:52.56,0:23:57.56,Default,,0,0,0,,Subtitle translation by: Jason Franzman

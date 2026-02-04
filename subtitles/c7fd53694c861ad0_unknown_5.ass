@@ -1,0 +1,266 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.02,0:00:07.31,Default,,0,0,0,,DIKEHENDAKI!!
+Dialogue: 0,0:00:07.40,0:00:09.82,Default,,0,0,0,,TACHIBANA KENTO, 11 TAHUN\NDAEMON PENYIMPAN
+Dialogue: 0,0:00:23.73,0:00:25.23,Default,,0,0,0,,{\i1}Ya, helo.{\i0}
+Dialogue: 0,0:00:25.31,0:00:29.31,Default,,0,0,0,,{\i1}Saya godam pangkalan data tentera,{\i0}\N{\i1}tapi mereka belum jumpa Kento lagi.{\i0}
+Dialogue: 0,0:00:29.40,0:00:32.48,Default,,0,0,0,,{\i1}Saya akan beritahu{\i0}\N{\i1}apabila saya dapat maklumat baru.{\i0}
+Dialogue: 0,0:00:33.19,0:00:35.82,Default,,0,0,0,,{\i1}Saya datang, Kento, Anna.{\i0}
+Dialogue: 0,0:00:44.02,0:00:49.52,Default,,0,0,0,,SELAMAT DATANG KE HAKATA
+Dialogue: 0,0:02:32.19,0:02:33.82,Default,,0,0,0,,- Kero?\N- Itu bukan sasaran kita.
+Dialogue: 0,0:02:33.90,0:02:35.78,Default,,0,0,0,,- Kero.\N- Itu daemon katak.
+Dialogue: 0,0:02:35.85,0:02:37.31,Default,,0,0,0,,- Hapuskannya.\N- Kero!
+Dialogue: 0,0:02:44.73,0:02:45.73,Default,,0,0,0,,Maafkan saya.
+Dialogue: 0,0:02:46.27,0:02:47.10,Default,,0,0,0,,Anna.
+Dialogue: 0,0:03:04.48,0:03:07.02,Default,,0,0,0,,- Selamat pulang, kamu berdua.\N- Anna.
+Dialogue: 0,0:03:07.90,0:03:10.11,Default,,0,0,0,,Kenapa ini? Kamu nampak muram.
+Dialogue: 0,0:03:10.90,0:03:15.36,Default,,0,0,0,,Tentera hampir nampak saya\Nwaktu saya cari makanan.
+Dialogue: 0,0:03:15.90,0:03:19.98,Default,,0,0,0,,Namun, daemon katak muncul tiba-tiba.
+Dialogue: 0,0:03:20.69,0:03:22.98,Default,,0,0,0,,Jadi, saya berjaya melarikan diri.
+Dialogue: 0,0:03:23.85,0:03:26.06,Default,,0,0,0,,Maksudnya, kamu bertuah.
+Dialogue: 0,0:03:27.15,0:03:32.48,Default,,0,0,0,,{\an8}Tidak! Daemon katak itu yang mati\Ndan bukan saya.
+Dialogue: 0,0:03:32.56,0:03:35.81,Default,,0,0,0,,Semuanya salah saya.\NIa tak buat apa-apa pun.
+Dialogue: 0,0:03:35.90,0:03:37.78,Default,,0,0,0,,Anna!
+Dialogue: 0,0:03:37.85,0:03:40.98,Default,,0,0,0,,Itu tak benar. Bukan salah kamu.
+Dialogue: 0,0:03:41.94,0:03:45.36,Default,,0,0,0,,Manusia yang salah.
+Dialogue: 0,0:03:49.06,0:03:51.48,Default,,0,0,0,,Kamu tak perlu risau lagi.
+Dialogue: 0,0:03:52.40,0:03:56.90,Default,,0,0,0,,Kita akan berganding bahu tak lama lagi
+Dialogue: 0,0:03:56.98,0:03:59.98,Default,,0,0,0,,untuk pastikan\Ntiada lagi daemon yang dibunuh.
+Dialogue: 0,0:04:00.48,0:04:01.94,Default,,0,0,0,,Anna? Anna!
+Dialogue: 0,0:04:05.31,0:04:09.60,Default,,0,0,0,,Kawasan di hadapan\Ntelah ditetapkan sebagai zon pertahanan.
+Dialogue: 0,0:04:10.27,0:04:12.52,Default,,0,0,0,,Boleh saya lihat pas keselamatan awak?
+Dialogue: 0,0:04:13.27,0:04:16.27,Default,,0,0,0,,Organisasi Keamanan minta saya menyiasat.
+Dialogue: 0,0:04:16.35,0:04:17.35,Default,,0,0,0,,Benarkan saya lalu.
+Dialogue: 0,0:04:17.44,0:04:22.07,Default,,0,0,0,,Maaf, tapi kami tak boleh\Nbenarkan sesiapa lalu tanpa pas.
+Dialogue: 0,0:04:28.48,0:04:31.36,Default,,0,0,0,,Dia ahli pasukan saya.
+Dialogue: 0,0:04:32.31,0:04:33.14,Default,,0,0,0,,Baik!
+Dialogue: 0,0:04:37.98,0:04:39.73,Default,,0,0,0,,Menghapuskan manusia?
+Dialogue: 0,0:04:39.81,0:04:41.77,Default,,0,0,0,,Kenapa Kento dan Anna terlibat?
+Dialogue: 0,0:04:43.40,0:04:48.03,Default,,0,0,0,,Daemon yang tak dikenal pasti itu\Nmahukan kuku Pandaemonium.
+Dialogue: 0,0:04:48.90,0:04:53.94,Default,,0,0,0,,Daemon itu tahu Anna boleh musnahkan\Nkaca diperkuat di muzium itu.
+Dialogue: 0,0:04:55.23,0:04:59.69,Default,,0,0,0,,Daemon yang boleh putar balik masa?\NDaemon yang Kento cari?
+Dialogue: 0,0:05:00.56,0:05:04.52,Default,,0,0,0,,Buat masa ini,\Naku tak tahu apa kebolehan daemon itu.
+Dialogue: 0,0:05:05.44,0:05:08.44,Default,,0,0,0,,Namun, yang kita tahu,\Nbudak-budak itu dalam bahaya.
+Dialogue: 0,0:05:09.81,0:05:11.69,Default,,0,0,0,,Bos, saya dah bawa ia.
+Dialogue: 0,0:05:14.10,0:05:14.93,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:05:16.23,0:05:17.27,Default,,0,0,0,,Igisu!
+Dialogue: 0,0:05:17.35,0:05:20.39,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:05:20.48,0:05:23.56,Default,,0,0,0,,Kerjasama awak\Nakan memanfaatkan kedua-dua pihak.
+Dialogue: 0,0:05:24.35,0:05:28.43,Default,,0,0,0,,Pengerusi arahkan kita\Ncari daemon itu sebelum tentera jumpa
+Dialogue: 0,0:05:28.52,0:05:30.23,Default,,0,0,0,,dan lindungi budak-budak itu.
+Dialogue: 0,0:05:34.23,0:05:38.48,Default,,0,0,0,,Terima kasih kerana benarkan aku masuk\Ndan bawa Igisu kepada aku.
+Dialogue: 0,0:05:39.15,0:05:42.23,Default,,0,0,0,,Namun, aku akan cari Kento\Ndengan cara aku sendiri.
+Dialogue: 0,0:05:43.31,0:05:45.73,Default,,0,0,0,,Apa? Tak kenang budi langsung!
+Dialogue: 0,0:05:45.81,0:05:48.23,Default,,0,0,0,,En. Kokonoe layan awak dengan baik,
+Dialogue: 0,0:05:48.31,0:05:49.14,Default,,0,0,0,,tapi awak…
+Dialogue: 0,0:05:50.90,0:05:53.23,Default,,0,0,0,,Hubungi aku jika kau jumpa dia.
+Dialogue: 0,0:05:54.06,0:05:56.23,Default,,0,0,0,,Aku pun risau juga.
+Dialogue: 0,0:05:59.06,0:06:00.27,Default,,0,0,0,,Aku ada soalan.
+Dialogue: 0,0:06:01.06,0:06:04.60,Default,,0,0,0,,Apakah masa depan Anna\Nsetelah semua ini selesai?
+Dialogue: 0,0:06:06.02,0:06:09.52,Default,,0,0,0,,Cuma pengerusi yang tahu jawapannya.
+Dialogue: 0,0:06:12.65,0:06:15.32,Default,,0,0,0,,Kau cuma jalankan tugas, betul tak?
+Dialogue: 0,0:06:20.60,0:06:23.14,Default,,0,0,0,,{\i1}Saya dah godam{\i0}\N{\i1}kamera pengawasan Bandar Hakata{\i0}
+Dialogue: 0,0:06:23.23,0:06:25.73,Default,,0,0,0,,{\i1}dan berjaya kesan{\i0}\N{\i1}orang yang nampak seperti Kento.{\i0}
+Dialogue: 0,0:06:25.81,0:06:28.56,Default,,0,0,0,,{\i1}Dia di bahagian Barat bandar.{\i0}
+Dialogue: 0,0:06:28.65,0:06:30.15,Default,,0,0,0,,{\i1}Saya akan hantar petanya.{\i0}
+Dialogue: 0,0:06:35.40,0:06:38.61,Default,,0,0,0,,Padamkan semua data\Nsetelah awak menghantarnya.
+Dialogue: 0,0:06:39.31,0:06:41.44,Default,,0,0,0,,Kita perlu lengahkan tentera\Nwalaupun sekejap.
+Dialogue: 0,0:06:53.65,0:06:54.48,Default,,0,0,0,,Anna?
+Dialogue: 0,0:06:58.40,0:07:00.19,Default,,0,0,0,,Anna.
+Dialogue: 0,0:07:22.02,0:07:26.27,Default,,0,0,0,,Saya suka mi goreng\Ndengan terung jeruk yang mak selalu buat.
+Dialogue: 0,0:07:26.35,0:07:29.56,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:29.65,0:07:31.82,Default,,0,0,0,,Mak terlupa pula.
+Dialogue: 0,0:07:31.90,0:07:35.11,Default,,0,0,0,,Kamu suka mi goreng dengan terung jeruk.
+Dialogue: 0,0:07:35.73,0:07:36.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:38.23,0:07:39.40,Default,,0,0,0,,Tak mengapa.
+Dialogue: 0,0:07:39.48,0:07:42.31,Default,,0,0,0,,Mi goreng daging pun sedap juga.\NBetul tak, Anna?
+Dialogue: 0,0:07:47.31,0:07:50.19,Default,,0,0,0,,Kamu betul-betul sayangkan Anna, ya?
+Dialogue: 0,0:07:50.94,0:07:52.69,Default,,0,0,0,,Anna sangat comel.
+Dialogue: 0,0:07:53.19,0:07:54.86,Default,,0,0,0,,Mereka silap.
+Dialogue: 0,0:07:54.94,0:07:57.02,Default,,0,0,0,,Tak mungkin Anna berbahaya.
+Dialogue: 0,0:07:57.56,0:08:00.35,Default,,0,0,0,,Kuasanya kadangkala memang hebat, tapi…
+Dialogue: 0,0:08:01.02,0:08:02.02,Default,,0,0,0,,Betul kata kamu.
+Dialogue: 0,0:08:02.94,0:08:06.44,Default,,0,0,0,,Kuasa Anna memang menakjubkan.
+Dialogue: 0,0:08:06.52,0:08:08.35,Default,,0,0,0,,Anna!
+Dialogue: 0,0:08:08.44,0:08:09.27,Default,,0,0,0,,Aduh!
+Dialogue: 0,0:08:11.19,0:08:13.11,Default,,0,0,0,,- Mak tak apa-apa?\N- Anna.
+Dialogue: 0,0:08:13.19,0:08:15.32,Default,,0,0,0,,Anna, kenapa awak buat begitu?
+Dialogue: 0,0:08:15.40,0:08:17.65,Default,,0,0,0,,- Anna.\N- Mak tak apa-apa.
+Dialogue: 0,0:08:17.73,0:08:19.52,Default,,0,0,0,,- Anna?\N- Jangan marah dia.
+Dialogue: 0,0:08:19.60,0:08:21.35,Default,,0,0,0,,Baik, mak.
+Dialogue: 0,0:08:21.44,0:08:22.27,Default,,0,0,0,,Anna.
+Dialogue: 0,0:08:22.35,0:08:24.31,Default,,0,0,0,,Siapa yang kamu panggil "mak"?
+Dialogue: 0,0:08:24.40,0:08:25.32,Default,,0,0,0,,Anna?
+Dialogue: 0,0:08:26.40,0:08:28.44,Default,,0,0,0,,Cik Kaede! Igisu!
+Dialogue: 0,0:08:28.52,0:08:29.60,Default,,0,0,0,,Anna!
+Dialogue: 0,0:08:29.69,0:08:31.44,Default,,0,0,0,,- Igigi!\N- Anna!
+Dialogue: 0,0:08:31.52,0:08:33.81,Default,,0,0,0,,Lama tak jumpa, Kento, Anna.
+Dialogue: 0,0:08:35.19,0:08:38.65,Default,,0,0,0,,Awak kawan anak saya?
+Dialogue: 0,0:08:45.81,0:08:50.23,Default,,0,0,0,,Kento, baguslah kamu dapat\Nmak kamu semula.
+Dialogue: 0,0:08:51.31,0:08:53.10,Default,,0,0,0,,Boleh saya cakap dengan kamu?
+Dialogue: 0,0:08:53.60,0:08:56.81,Default,,0,0,0,,Pn. Kaoru, izinkan saya\Nbercakap dengan Kento sebentar.
+Dialogue: 0,0:08:57.31,0:09:00.69,Default,,0,0,0,,Tunggu di sini, mak.\NNanti saya datang balik.
+Dialogue: 0,0:09:01.35,0:09:02.85,Default,,0,0,0,,- Igigi.\N- Anna!
+Dialogue: 0,0:09:03.48,0:09:05.19,Default,,0,0,0,,Awak pun patut tunggu di sini.
+Dialogue: 0,0:09:08.85,0:09:09.85,Default,,0,0,0,,Anna.
+Dialogue: 0,0:09:14.27,0:09:16.23,Default,,0,0,0,,Kita kesuntukan masa.
+Dialogue: 0,0:09:16.31,0:09:19.02,Default,,0,0,0,,Kamu tak boleh sembunyi di sini\Nselama-lamanya.
+Dialogue: 0,0:09:19.10,0:09:20.85,Default,,0,0,0,,Mari kita tinggalkan Hakata.
+Dialogue: 0,0:09:21.52,0:09:23.35,Default,,0,0,0,,Saya kena beritahu mak saya.
+Dialogue: 0,0:09:26.19,0:09:27.52,Default,,0,0,0,,Dengar sini, Kento.
+Dialogue: 0,0:09:27.60,0:09:31.27,Default,,0,0,0,,Ada daemon jahat\Nyang merancang untuk hapuskan manusia.
+Dialogue: 0,0:09:32.10,0:09:33.31,Default,,0,0,0,,Yakah?
+Dialogue: 0,0:09:34.27,0:09:37.69,Default,,0,0,0,,Kento, itu bukan mak kamu.
+Dialogue: 0,0:09:38.48,0:09:40.40,Default,,0,0,0,,- Itu daemon…\N- Cukup!
+Dialogue: 0,0:09:40.48,0:09:43.98,Default,,0,0,0,,Saya tahulah. Dia belum jadi mak saya.
+Dialogue: 0,0:09:44.06,0:09:45.81,Default,,0,0,0,,Namun, lambat laun,
+Dialogue: 0,0:09:45.90,0:09:47.94,Default,,0,0,0,,dia akan jadi mak saya yang sebenar.
+Dialogue: 0,0:09:48.02,0:09:51.02,Default,,0,0,0,,Jadi, tak bolehkah kita beri dia masa?
+Dialogue: 0,0:09:55.35,0:09:57.10,Default,,0,0,0,,Kamu ditipu.
+Dialogue: 0,0:09:58.65,0:10:02.65,Default,,0,0,0,,Saya cuma nak bersama mak saya dan Anna.
+Dialogue: 0,0:10:03.23,0:10:06.52,Default,,0,0,0,,Boleh awak beri kami masa? Tolonglah.
+Dialogue: 0,0:10:19.31,0:10:20.19,Default,,0,0,0,,Igigi?
+Dialogue: 0,0:10:24.40,0:10:25.65,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:10:27.44,0:10:28.32,Default,,0,0,0,,Igigi?
+Dialogue: 0,0:10:36.06,0:10:37.10,Default,,0,0,0,,Igigi?
+Dialogue: 0,0:10:37.19,0:10:40.23,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:10:40.31,0:10:43.94,Default,,0,0,0,,Jika awak nak jadi\Nhaiwan peliharaan manusia,
+Dialogue: 0,0:10:44.02,0:10:45.73,Default,,0,0,0,,awak boleh duduk di dalam.
+Dialogue: 0,0:10:46.23,0:10:48.69,Default,,0,0,0,,Akhirnya kau tunjukkan sifat sebenar kau.
+Dialogue: 0,0:10:55.23,0:10:56.90,Default,,0,0,0,,Anna, maafkan saya.
+Dialogue: 0,0:10:56.98,0:10:57.86,Default,,0,0,0,,Anna.
+Dialogue: 0,0:10:58.44,0:11:01.98,Default,,0,0,0,,{\an8}- Dengar sini. Saya nak minta tolong.\N- Anna?
+Dialogue: 0,0:11:02.48,0:11:07.19,Default,,0,0,0,,{\an8}Saya akan rasa sangat gembira\Njika awak dapat terima mak saya.
+Dialogue: 0,0:11:07.27,0:11:11.19,Default,,0,0,0,,Mari kita hidup sebagai keluarga semula.
+Dialogue: 0,0:11:11.27,0:11:12.98,Default,,0,0,0,,Anna.
+Dialogue: 0,0:11:14.27,0:11:16.23,Default,,0,0,0,,Anna? Anna!
+Dialogue: 0,0:11:16.31,0:11:17.35,Default,,0,0,0,,Apa halnya?
+Dialogue: 0,0:11:18.27,0:11:21.19,Default,,0,0,0,,Lepaskan Igisu sekarang, daemon bedebah!
+Dialogue: 0,0:11:22.19,0:11:24.40,Default,,0,0,0,,Kau risau tentang daemon?
+Dialogue: 0,0:11:25.90,0:11:31.07,Default,,0,0,0,,Manusia macam kau\Nyang hanya tahu mempergunakan mereka?
+Dialogue: 0,0:12:04.81,0:12:09.81,Default,,0,0,0,,Semua ini salah kau\Nkerana kau cuba bawa Kento pergi.
+Dialogue: 0,0:12:09.90,0:12:11.03,Default,,0,0,0,,Cik Kaede!
+Dialogue: 0,0:12:15.10,0:12:16.18,Default,,0,0,0,,Kento.
+Dialogue: 0,0:12:24.27,0:12:25.35,Default,,0,0,0,,Mak!
+Dialogue: 0,0:12:30.77,0:12:33.69,Default,,0,0,0,,Mari kita buat perjanjian, Kento.
+Dialogue: 0,0:12:34.65,0:12:36.57,Default,,0,0,0,,Anna!
+Dialogue: 0,0:12:36.65,0:12:38.40,Default,,0,0,0,,Awak tak kisahkah?
+Dialogue: 0,0:12:38.48,0:12:40.90,Default,,0,0,0,,Dia akan mati jika awak tak buat apa-apa.
+Dialogue: 0,0:12:43.02,0:12:45.65,Default,,0,0,0,,Sanggup awak buat begini?\NAwak memang teruk!
+Dialogue: 0,0:12:46.44,0:12:49.02,Default,,0,0,0,,Saya boleh guna kebolehan saya\Nuntuk selamatkan dia
+Dialogue: 0,0:12:49.52,0:12:52.35,Default,,0,0,0,,jika awak dengar cakap saya.
+Dialogue: 0,0:12:53.35,0:12:55.23,Default,,0,0,0,,Bagaimana, Kento?
+Dialogue: 0,0:13:01.23,0:13:02.44,Default,,0,0,0,,Manusia penyibuk!
+Dialogue: 0,0:13:05.27,0:13:08.06,Default,,0,0,0,,Kento, semuanya bergantung pada awak.
+Dialogue: 0,0:13:18.56,0:13:19.69,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:13:20.69,0:13:23.61,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:13:25.15,0:13:29.53,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:13:29.60,0:13:31.35,Default,,0,0,0,,Tak mungkin! Cik Kaede?
+Dialogue: 0,0:13:31.94,0:13:34.69,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:13:36.69,0:13:37.57,Default,,0,0,0,,Dia masih hidup.
+Dialogue: 0,0:13:42.65,0:13:44.15,Default,,0,0,0,,Lukanya dah tiada?
+Dialogue: 0,0:13:44.81,0:13:46.23,Default,,0,0,0,,Apa yang berlaku?
+Dialogue: 0,0:13:46.98,0:13:49.06,Default,,0,0,0,,PENGENALAN RASMI PASUKAN PERTAHANAN\NMAKI SHINYA
+Dialogue: 0,0:13:50.56,0:13:51.81,Default,,0,0,0,,Dibenarkan masuk.
+Dialogue: 0,0:13:54.65,0:13:55.48,Default,,0,0,0,,Anna?
+Dialogue: 0,0:14:02.44,0:14:05.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:14:08.94,0:14:11.94,Default,,0,0,0,,Kepala saya! Sakitnya!
+Dialogue: 0,0:14:12.94,0:14:15.90,Default,,0,0,0,,Itu relang leher terbaru\NOrganisasi Keamanan.
+Dialogue: 0,0:14:15.98,0:14:20.27,Default,,0,0,0,,Saya dah ubah suai agar ia boleh digunakan\Nke atas manusia yang dicemari daemonium.
+Dialogue: 0,0:14:20.77,0:14:25.65,Default,,0,0,0,,Jangan cuba tanggalkannya\Natau suruh Anna menyimpannya.
+Dialogue: 0,0:14:26.52,0:14:30.77,Default,,0,0,0,,Relang leher itu telah melekat\Npada saraf di leher awak.
+Dialogue: 0,0:14:31.85,0:14:33.60,Default,,0,0,0,,Awak mesti dalam kesakitan.
+Dialogue: 0,0:14:39.27,0:14:40.90,Default,,0,0,0,,Tunjukkan pengenalan awak.
+Dialogue: 0,0:14:43.23,0:14:44.11,Default,,0,0,0,,Apa?
+Dialogue: 0,0:14:44.19,0:14:47.90,Default,,0,0,0,,Unit awak tiada kaitan dengan tapak ini.
+Dialogue: 0,0:14:47.98,0:14:50.73,Default,,0,0,0,,Kenapa awak di sini?\NAda apa di dalam kenderaan awak?
+Dialogue: 0,0:14:53.56,0:14:56.44,Default,,0,0,0,,Biar betul? Budak yang dikehendaki itu!
+Dialogue: 0,0:14:56.52,0:14:58.52,Default,,0,0,0,,Beritahu pegawai atasan sekarang!
+Dialogue: 0,0:15:11.35,0:15:12.68,Default,,0,0,0,,{\i1}Perhatian, semua.{\i0}
+Dialogue: 0,0:15:12.77,0:15:15.56,Default,,0,0,0,,{\i1}Siap sedia untuk berdepan{\i0}\N{\i1}dengan daemon berbahaya.{\i0}
+Dialogue: 0,0:15:16.06,0:15:19.35,Default,,0,0,0,,{\i1}Organisasi Keamanan melaporkan{\i0}\N{\i1}ia ada di dalam muzium.{\i0}
+Dialogue: 0,0:15:19.98,0:15:23.61,Default,,0,0,0,,{\i1}Saya ulang, daemon berbahaya itu{\i0}\N{\i1}ada di dalam muzium.{\i0}
+Dialogue: 0,0:15:25.48,0:15:27.52,Default,,0,0,0,,Kamu semua jangan bergerak!
+Dialogue: 0,0:15:40.81,0:15:42.64,Default,,0,0,0,,Tembak! Hapuskan dia!
+Dialogue: 0,0:15:48.44,0:15:52.44,Default,,0,0,0,,Aku dah muak dengan perangai manusia.
+Dialogue: 0,0:16:00.90,0:16:02.61,Default,,0,0,0,,Apa semua ini?
+Dialogue: 0,0:16:02.69,0:16:04.90,Default,,0,0,0,,Mari, tuan. Kita pergi dari sini!
+Dialogue: 0,0:16:13.19,0:16:14.82,Default,,0,0,0,,ORGANISASI KEAMANAN
+Dialogue: 0,0:16:16.31,0:16:18.02,Default,,0,0,0,,Ada benda yang tak kena.
+Dialogue: 0,0:16:38.90,0:16:39.73,Default,,0,0,0,,Anna.
+Dialogue: 0,0:16:44.15,0:16:47.36,Default,,0,0,0,,Cepat sekat pintu masuk.
+Dialogue: 0,0:16:47.44,0:16:50.07,Default,,0,0,0,,Kalau tak,\NKento akan menderita lebih teruk.
+Dialogue: 0,0:16:55.15,0:16:55.98,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:00.06,0:17:00.98,Default,,0,0,0,,Anna.
+Dialogue: 0,0:17:02.56,0:17:05.56,Default,,0,0,0,,Kepala saya rasa nak pecah!
+Dialogue: 0,0:17:05.65,0:17:06.69,Default,,0,0,0,,Anna.
+Dialogue: 0,0:17:06.77,0:17:10.94,Default,,0,0,0,,Zarah daemonium\Ndi dalam kepalanya dah nak menetas.
+Dialogue: 0,0:17:11.90,0:17:15.07,Default,,0,0,0,,Mungkin tenaga daripada relang leher itu\Nberinteraksi dengannya,
+Dialogue: 0,0:17:15.15,0:17:17.11,Default,,0,0,0,,lalu membuatkannya terjaga.
+Dialogue: 0,0:17:17.85,0:17:19.77,Default,,0,0,0,,Kadar pertumbuhannya luar biasa.
+Dialogue: 0,0:17:22.85,0:17:23.98,Default,,0,0,0,,Sakitnya!
+Dialogue: 0,0:17:24.73,0:17:27.90,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:27.98,0:17:29.15,Default,,0,0,0,,Parah!
+Dialogue: 0,0:17:35.15,0:17:39.07,Default,,0,0,0,,Bagaimana kita nak masuk\Ndan selamatkan Kento dan Anna?
+Dialogue: 0,0:17:39.85,0:17:41.73,Default,,0,0,0,,Ando, giliran awak.
+Dialogue: 0,0:17:42.44,0:17:43.69,Default,,0,0,0,,Baik, tuan.
+Dialogue: 0,0:17:43.77,0:17:44.81,Default,,0,0,0,,Pintu!
+Dialogue: 0,0:17:44.90,0:17:46.23,Default,,0,0,0,,Pintu!
+Dialogue: 0,0:17:47.94,0:17:50.44,Default,,0,0,0,,Anna, musnahkan ini.
+Dialogue: 0,0:17:50.52,0:17:52.44,Default,,0,0,0,,Anna, jangan.
+Dialogue: 0,0:17:54.77,0:17:57.06,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:59.90,0:18:03.73,Default,,0,0,0,,Nampaknya awak tak mampu musnahkan\Nkaca itu dalam bentuk awak sekarang.
+Dialogue: 0,0:18:03.81,0:18:06.77,Default,,0,0,0,,Saya perlukan bentuk terkuat awak.
+Dialogue: 0,0:18:11.27,0:18:13.52,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:20.15,0:18:21.15,Default,,0,0,0,,{\an8}Anna?
+Dialogue: 0,0:18:23.60,0:18:26.93,Default,,0,0,0,,{\an8}Anna, mari kita bersama\Nselama-lamanya, okey?
+Dialogue: 0,0:18:33.19,0:18:34.19,Default,,0,0,0,,Anna?
+Dialogue: 0,0:18:42.31,0:18:44.60,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:48.65,0:18:51.28,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:55.81,0:19:00.39,Default,,0,0,0,,Aum!
+Dialogue: 0,0:19:03.27,0:19:04.85,Default,,0,0,0,,Chumi?
+Dialogue: 0,0:19:05.35,0:19:06.89,Default,,0,0,0,,- Aum!\N- Chumi!
+Dialogue: 0,0:19:07.40,0:19:08.40,Default,,0,0,0,,Aum!
+Dialogue: 0,0:19:13.56,0:19:14.39,Default,,0,0,0,,Aum!
+Dialogue: 0,0:19:16.27,0:19:17.23,Default,,0,0,0,,Aum!
+Dialogue: 0,0:19:18.48,0:19:20.15,Default,,0,0,0,,Chumi.
+Dialogue: 0,0:19:20.23,0:19:21.27,Default,,0,0,0,,Chumi?
+Dialogue: 0,0:19:32.35,0:19:34.06,Default,,0,0,0,,Anna.
+Dialogue: 0,0:19:34.81,0:19:39.23,Default,,0,0,0,,Anna, awak masih percaya\Nmanusia dan daemon boleh hidup bersama?
+Dialogue: 0,0:19:39.98,0:19:45.11,Default,,0,0,0,,Walaupun manusia dapat pendam\Nperasaan negatif mereka terhadap daemon,
+Dialogue: 0,0:19:45.60,0:19:48.10,Default,,0,0,0,,kita takkan dapat hidup secara aman.
+Dialogue: 0,0:19:49.27,0:19:51.31,Default,,0,0,0,,Chumi.
+Dialogue: 0,0:19:51.81,0:19:53.98,Default,,0,0,0,,Mesti awak pun tahu tentang itu.
+Dialogue: 0,0:19:54.69,0:19:56.52,Default,,0,0,0,,Mari kita saling membantu.
+Dialogue: 0,0:19:56.60,0:20:02.73,Default,,0,0,0,,{\an8}Jika tidak, daemon akan selama-lamanya\Nditindas oleh manusia.
+Dialogue: 0,0:20:02.81,0:20:08.48,Default,,0,0,0,,{\an8}Kita perlu bersatu untuk membina suaka\Nyang boleh melindungi kewujudan kita.
+Dialogue: 0,0:20:08.56,0:20:11.60,Default,,0,0,0,,{\an8}Namun, kita mesti hapuskan manusia\Nuntuk melakukannya.
+Dialogue: 0,0:20:12.15,0:20:16.44,Default,,0,0,0,,Awak pula perlu gunakan kuasa awak\Nuntuk membantu perjuangan kita.
+Dialogue: 0,0:20:20.69,0:20:21.52,Default,,0,0,0,,Pintu.
+Dialogue: 0,0:20:24.23,0:20:25.23,Default,,0,0,0,,Pintu!
+Dialogue: 0,0:20:26.23,0:20:27.06,Default,,0,0,0,,Parah.
+Dialogue: 0,0:20:27.56,0:20:28.60,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:20:30.23,0:20:33.73,Default,,0,0,0,,Anna, awak di pihak mana?
+Dialogue: 0,0:20:34.35,0:20:35.64,Default,,0,0,0,,Manusia?
+Dialogue: 0,0:20:36.56,0:20:39.31,Default,,0,0,0,,Atau daemon?
+Dialogue: 0,0:20:45.31,0:20:46.31,Default,,0,0,0,,Apa?
+Dialogue: 0,0:20:52.27,0:20:53.35,Default,,0,0,0,,Chumi.
+Dialogue: 0,0:20:56.06,0:20:56.98,Default,,0,0,0,,Chumi.
+Dialogue: 0,0:20:58.02,0:20:58.85,Default,,0,0,0,,Begitu.
+Dialogue: 0,0:20:59.35,0:21:00.56,Default,,0,0,0,,Sungguh mengecewakan.
+Dialogue: 0,0:21:01.31,0:21:04.98,Default,,0,0,0,,Saya ingat kita boleh\Nbersama macam keluarga.
+Dialogue: 0,0:21:09.56,0:21:10.98,Default,,0,0,0,,Dengar sini, manusia.
+Dialogue: 0,0:21:11.06,0:21:15.35,Default,,0,0,0,,Kalian akan merasai\Ndendam daemon yang sekian lama terpendam!
+Dialogue: 0,0:21:16.40,0:21:19.40,Default,,0,0,0,,Ando, bawa kita pergi dari sini sekarang!
+Dialogue: 0,0:23:54.15,0:23:56.61,Default,,0,0,0,,Terjemahan sari kata oleh Syahmi Sapperi
